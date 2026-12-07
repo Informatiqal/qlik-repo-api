@@ -2,7 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.18.2] - 2026-12-07
+- `sessionCookieIsolation` and `sessionCookieCustomPath` properties added to `VirtualProxyConfig`
+- `EngineServiceCondensed` property added to `EngineHealth`
+- dependency updates
+
 ## [0.18.1] - 2026-11-24
+
 - fix: for `reloadTask` the methods `scriptLogGet` and `scriptLogFileGet` correctly call `reloadtask` endpoint instead of `externalprogramtask
 - dependency updates
 
@@ -342,7 +348,7 @@ const appName = qlikApp.details.name;
 // all app methods will be exposed:
 
 await qlikApp.update({
-  name: "new-app-name",
+    name: "new-app-name",
 });
 
 await qlikApp.remove();
