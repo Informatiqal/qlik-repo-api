@@ -2,6 +2,9 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.18.3] - 2026-12-08
+- `sessionCookieIsolation` and `sessionCookieCustomPath` properties can be used in updating `VirtualProxyConfig`
+
 ## [0.18.2] - 2026-12-07
 - `sessionCookieIsolation` and `sessionCookieCustomPath` properties added to `VirtualProxyConfig`
 - `EngineServiceCondensed` property added to `EngineHealth`

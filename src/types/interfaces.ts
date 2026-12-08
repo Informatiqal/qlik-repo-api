@@ -914,6 +914,8 @@ export interface IVirtualProxyUpdate {
     enableEngineHealthCheckData?: boolean;
     useStickyLoadBalancing?: boolean;
     loadBalancingAlgorithm?: "RoundRobin" | "MemoryAllocation";
+    sessionCookieIsolation?: "Restricted" | "CookieSharing" | "CustomPath";
+    sessionCookieCustomPath?: string;
 }
 
 export interface IVirtualProxyCreate {
@@ -974,6 +976,8 @@ export interface IVirtualProxyCreate {
     enableEngineHealthCheckData?: boolean;
     useStickyLoadBalancing?: boolean;
     loadBalancingAlgorithm?: "RoundRobin" | "MemoryAllocation";
+    sessionCookieIsolation?: "Restricted" | "CookieSharing" | "CustomPath";
+    sessionCookieCustomPath?: string;
 }
 export interface IProxyCreate {
     prefix?: string;
@@ -1141,7 +1145,7 @@ export interface IVirtualProxyConfigCondensed {
     enableEngineHealthCheckData?: boolean;
     loadBalancingAlgorithm?: number;
     sessionCookieIsolation?: number;
-    sessionCookieCustomPath?: string
+    sessionCookieCustomPath?: string;
 }
 
 export interface IVirtualProxyConfig extends IVirtualProxyConfigCondensed {
